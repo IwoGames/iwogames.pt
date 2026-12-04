@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "aviso": 1.0,
+  "precoReforcos": 1.0,
+  "prendas": [15, 20, 25, 30, 40, 50, 100],
+  "regresso": 60,
+  "evento": -1,
+  "minutosAnuncio": 15,
+  "versaoMinima": 0
+}
