@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "versaoMinima": 0,
+  "minutosAnuncio": 15,
+  "anunciosDiarios": 4,
+  "creditosAnuncio": 100,
+  "paciencia": 1.0,
+  "pragas": 1.0,
+  "abFracao": 0,
+  "b": {}
+}
