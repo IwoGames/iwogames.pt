@@ -1,0 +1,12 @@
+{
+"v": 1,
+"versaoMinima": 0,
+"anuncios": true,
+"loja": true,
+"convites": true,
+"opinioes": true,
+"pastelaria": true,
+"imprevistos": true,
+"ritmoClientes": 1.0,
+"premioDiario": 1.0
+}
