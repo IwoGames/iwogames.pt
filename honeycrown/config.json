@@ -6,5 +6,9 @@
 "convites": true,
 "opinioes": true,
 "videosPorDia": 8,
-"ritmoIncursoes": 1.0
+"ritmoIncursoes": 1.0,
+"evento": "natal",
+"eventoInicio": 20261222,
+"eventoFim": 20261228,
+"eventoBonus": 2.0
 }
