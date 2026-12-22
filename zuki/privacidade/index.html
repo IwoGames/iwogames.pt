@@ -14,7 +14,7 @@
 <main class="wrap policy">
 
 <h1>Política de privacidade — Zuki: A Cidade das Engenhocas</h1>
-<p class="muted">Última atualização: 18 de dezembro de 2026</p>
+<p class="muted">Última atualização: 22 de dezembro de 2026</p>
 <p>Esta política explica que dados o jogo <strong>Zuki: A Cidade das Engenhocas</strong> (Android, Google Play) usa, para quê, com quem são partilhados, durante quanto tempo e como pode exercer os seus direitos. Aplica-se apenas a este jogo.</p>
 
 <h2>1. Quem é o responsável</h2>
@@ -22,7 +22,7 @@
 
 <h2>2. Resumo</h2>
 <ul>
-<li>Não pedimos nome, email, telefone nem conta: joga-se sem registo.</li>
+<li>Não pedimos nome, email, telefone nem conta: joga-se sem registo. O email só chega até nós se o escrever no formulário «Dar a minha opinião» para ter resposta, ou se nos escrever.</li>
 <li>O progresso e as opções ficam guardados só no seu telemóvel.</li>
 <li>Na primeira utilização, o jogo pergunta o mês e o ano de nascimento para mostrar anúncios e funções adequados à idade. Não guardamos a data: só o grupo de idade, e só no telemóvel.</li>
 <li>Os vídeos de anúncio com prémio só aparecem quando escolhe vê-los. A partir dos 13 anos, o jogo mostra também, no máximo de 15 em 15 minutos, um anúncio de ecrã inteiro em pausas naturais do jogo. Quem compra o Pacote Apoiante ou subscreve o VIP mensal («sem anúncios») não vê anúncios. Os anúncios personalizados dependem do seu consentimento, que pode mudar a qualquer momento no jogo.</li>
@@ -59,7 +59,7 @@
 </ul>
 <h3>Estatísticas anónimas — Unity Analytics e Google Analytics para Firebase (opcional, a partir dos 13 anos)</h3>
 <ul>
-<li><strong>Dados:</strong> um identificador anónimo gerado pela Unity, um identificador da instalação gerado pelo Firebase, dados técnicos do dispositivo (modelo, sistema, idioma, país aproximado, endereço IP) e eventos de utilização, como iniciar uma partida, chegar a um posto de controlo, perder, vencer um setor, ver anúncios, responder a avisos ou ao questionário «Dar a minha opinião» (3 escolhas, sem texto livre). Se instalou o jogo a partir de um link de convite de um amigo, o Firebase regista também a campanha desse link (por exemplo «amigo»), que a Google Play indica ao jogo; o link não leva dados de quem o enviou. No Firebase, a recolha do identificador de publicidade e os sinais de personalização de anúncios estão desligados. Nunca recolhemos nome, email nem a data de nascimento.</li>
+<li><strong>Dados:</strong> um identificador anónimo gerado pela Unity, um identificador da instalação gerado pelo Firebase, dados técnicos do dispositivo (modelo, sistema, idioma, país aproximado, endereço IP) e eventos de utilização, como iniciar uma partida, chegar a um posto de controlo, perder, vencer um setor, ver anúncios, responder a avisos, enviar a sua opinião, convidar amigos e os anúncios pedidos, carregados e mostrados. Se instalou o jogo a partir de um link de convite de um amigo, o Firebase regista também a campanha desse link (por exemplo «amigo»), que a Google Play indica ao jogo; o link não leva dados de quem o enviou. No Firebase, a recolha do identificador de publicidade e os sinais de personalização de anúncios estão desligados. Nunca recolhemos nome, email nem a data de nascimento.</li>
 <li><strong>Primeiros minutos:</strong> para perceber onde os jogadores novos desistem, o jogo marca no próprio telemóvel alguns passos (abrir o jogo, começar e terminar o primeiro mundo, a primeira queda e voltar ao fim de 1, 7 e 30 dias). Essas marcas não saem do telemóvel; só são enviadas, uma única vez, se aceitar as estatísticas.</li>
 <li><strong>Para quê:</strong> perceber onde os jogadores se perdem e melhorar o jogo.</li>
 <li><strong>Base legal:</strong> consentimento (alínea a)). O jogo pergunta uma vez, depois da primeira vitória, e só começa se disser que sim; pode retirar o consentimento nas Definições a qualquer momento.</li>
@@ -100,6 +100,25 @@
 <li><strong>Para quê:</strong> permitir-lhe mostrar o resultado a quem quiser.</li>
 <li><strong>Base legal:</strong> execução do contrato, a seu pedido (alínea b)).</li>
 </ul>
+<h3>Dar a minha opinião — Cloud Firestore do Firebase (opcional, a partir da versão 1.0.4)</h3>
+<ul>
+<li><strong>Dados:</strong> se abrir «Dar a minha opinião» nas Definições e tocar em «Enviar», recebemos o que escreveu (o que gosta no jogo, o que mudava e erros que encontrou, até 600 letras cada), a versão do jogo, o idioma e a data. O email só é enviado se o escrever no campo próprio, para ter resposta. Abaixo dos 13 anos o formulário tem só 3 perguntas de escolha, sem texto livre. Não escreva dados pessoais que não sejam necessários. É uma opinião para a IWO Games, não uma avaliação na Google Play. Quem envia recebe 100 rodas uma única vez, seja qual for a opinião.</li>
+<li><strong>Onde:</strong> no Cloud Firestore do projeto Zuki, um serviço do Firebase da Google, com os dados guardados na Bélgica (União Europeia). As regras do serviço só deixam o jogo criar opiniões: o jogo não as consegue ler, mudar nem apagar.</li>
+<li><strong>Para quê:</strong> melhorar o jogo, corrigindo primeiro o que mais se repete, e responder-lhe se deixar o email.</li>
+<li><strong>Base legal:</strong> consentimento, ao enviar (alínea a)).</li>
+</ul>
+<h3>Convidar amigos (opcional, a partir dos 13 anos e da versão 1.0.4)</h3>
+<ul>
+<li><strong>Dados:</strong> o link que partilha («Convidar um amigo» nas Definições ou «PARTILHAR» na vitória) leva um código de 10 letras gerado ao acaso no seu telemóvel, que não identifica a pessoa. Quando um amigo instala o jogo por esse link, a Google Play indica o código ao jogo dele (Play Install Referrer) e ele recebe um prémio de boas-vindas. Quando esse amigo termina o primeiro mundo, o jogo dele guarda no Cloud Firestore do projeto Zuki, sob esse código, outro identificador aleatório e a data. O seu jogo consulta, no máximo de 6 em 6 horas, quantos amigos convidados terminaram o primeiro mundo, para lhe dar o prémio.</li>
+<li><strong>Para quê:</strong> dar os prémios dos convites a quem convidou e a quem foi convidado.</li>
+<li><strong>Base legal:</strong> execução do contrato, a seu pedido (alínea b)).</li>
+</ul>
+<h3>Verificação do jogo — Firebase App Check e Google Play Integrity (a partir da versão 1.0.4)</h3>
+<ul>
+<li><strong>Dados:</strong> antes de enviar uma opinião ou um registo de convite, o jogo pede à Google Play um atestado de que é o Zuki original, instalado pela Google Play, num telemóvel que não foi adulterado. A Google trata para isso dados técnicos do telemóvel, da instalação e da conta Google Play. O Firebase App Check confirma o atestado; nós recebemos só o resultado (válido ou não).</li>
+<li><strong>Para quê:</strong> impedir abusos, como opiniões falsas em massa ou prémios ganhos com instalações falsas.</li>
+<li><strong>Base legal:</strong> interesse legítimo na segurança do jogo e na prevenção de fraude (alínea f)).</li>
+</ul>
 <h3>Comunidade — Discord (só nas versões anteriores à 1.0.0)</h3>
 <ul>
 <li><strong>Dados:</strong> nas versões anteriores à 1.0.0, as Definições tinham, a partir dos 13 anos, um botão «Comunidade» que só abria a ligação para o servidor do jogo no Discord. O jogo não envia dados seus para o Discord. O que fizer no Discord é tratado pelo Discord, segundo a <a href="https://discord.com/privacy" target="_blank" rel="noopener">política de privacidade dele</a>. A partir da versão 1.0.0, o jogo já não tem esse botão.</li>
@@ -108,7 +127,7 @@
 <p>Não é obrigado a fornecer dados. Sem consentimento, os anúncios continuam a funcionar mas não são personalizados; sem os dados que a Google Play pede, não é possível comprar; sem aceitar as estatísticas, os lembretes ou a gravação na nuvem, o jogo funciona na mesma. Não tomamos decisões automatizadas com efeitos jurídicos sobre si.</p>
 
 <h2>4. Com quem partilhamos</h2>
-<p>Só com a Google, que atua como subcontratante ou, nos anúncios, como responsável independente, e com a Unity Technologies, que atua como subcontratante no serviço de compras e nas estatísticas anónimas. Nas estatísticas anónimas, a Google (Google Analytics para Firebase) atua também como subcontratante. A GitHub, Inc. aloja o nosso site e, por isso, recebe o pedido do ficheiro de configuração. Pode ler as políticas destas empresas:</p>
+<p>Só com a Google, que atua como subcontratante ou, nos anúncios, como responsável independente, e com a Unity Technologies, que atua como subcontratante no serviço de compras e nas estatísticas anónimas. Nas estatísticas anónimas, nas opiniões e nos convites, a Google (Google Analytics para Firebase, Cloud Firestore e App Check) atua também como subcontratante; na verificação Play Integrity, a Google trata os dados segundo a sua própria política. A GitHub, Inc. aloja o nosso site e, por isso, recebe o pedido do ficheiro de configuração. Pode ler as políticas destas empresas:</p>
 <ul>
 <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidade da Google</a></li>
 <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Como a Google usa os dados das apps parceiras (AdMob)</a></li>
@@ -129,6 +148,8 @@
 <li><strong>Gravação na nuvem:</strong> até a apagar nas definições do Google Play Games ou apagar a conta Google.</li>
 <li><strong>Compras:</strong> os registos guardados pela Google Play e os documentos fiscais pelo prazo legal (em Portugal, 10 anos).</li>
 <li><strong>Ficheiro de configuração:</strong> o jogo guarda no telemóvel a última cópia do ficheiro; os registos técnicos do servidor seguem os prazos da GitHub.</li>
+<li><strong>Opiniões:</strong> até 12 meses depois de enviadas; o email, se o deixar, é apagado depois de lhe respondermos.</li>
+<li><strong>Convites:</strong> até 12 meses depois do registo.</li>
 <li><strong>Emails de apoio:</strong> pelo tempo necessário para tratar o assunto.</li>
 </ul>
 
@@ -139,6 +160,7 @@
 <li><strong>Idade:</strong> a pergunta aparece uma só vez. Para a repetir, limpe os dados da app nas definições do Android.</li>
 <li><strong>Identificador de publicidade:</strong> nas definições do Android (<em>Privacidade › Anúncios</em>) pode repô-lo ou apagá-lo.</li>
 <li><strong>Apagar tudo o que está no telemóvel:</strong> desinstale o jogo ou limpe os dados da app nas definições do Android.</li>
+<li><strong>Opinião enviada:</strong> se quiser que a apaguemos antes do prazo, escreva para apoio@iwogames.pt dizendo, se possível, o dia em que a enviou e o texto.</li>
 <li><strong>Pedir o apagamento de outros dados:</strong> escreva para <a href="mailto:apoio@iwogames.pt?subject=Zuki%20-%20apagar%20dados">apoio@iwogames.pt</a> com o assunto «Zuki – apagar dados». Os dados de anúncios são da Google e apagam-se pelos meios indicados acima; os registos de compras ficam guardados pelo prazo legal.</li>
 </ul>
 
