@@ -1,14 +1,53 @@
 {
-"v": 1,
-"versaoMinima": 0,
-"anuncios": true,
-"loja": true,
-"convites": true,
-"opinioes": true,
-"videosPorDia": 8,
-"ritmoIncursoes": 1.0,
-"evento": "natal",
-"eventoInicio": 20261222,
-"eventoFim": 20261228,
-"eventoBonus": 2.0
+    "v": 1,
+    "versaoMinima": 0,
+    "anuncios": true,
+    "loja": true,
+    "convites": true,
+    "opinioes": true,
+    "videosPorDia": 8,
+    "ritmoIncursoes": 1.0,
+    "passe": true,
+    "passeBonus": 2.0,
+    "evento": "natal",
+    "eventoInicio": 20261222,
+    "eventoFim": 20261228,
+    "eventoBonus": 2.0,
+    "eventos": [
+        {
+            "id": "anonovo",
+            "inicio": 20270102,
+            "fim": 20270131,
+            "bonus": 2.0,
+            "paises": ""
+        },
+        {
+            "id": "imlek",
+            "inicio": 20270203,
+            "fim": 20270207,
+            "bonus": 2.0,
+            "paises": "ID,MY,SG,CN,TW,HK,MO,VN,KR"
+        },
+        {
+            "id": "ramadan",
+            "inicio": 20270208,
+            "fim": 20270308,
+            "bonus": 1.5,
+            "paises": "ID,MY,BN,PK,BD,SA,AE,QA,KW,BH,OM,JO,EG,MA,DZ,TN,TR,IQ,AF,UZ,KZ,AZ,SN,ML,NE"
+        },
+        {
+            "id": "lebaran",
+            "inicio": 20270309,
+            "fim": 20270321,
+            "bonus": 2.0,
+            "paises": "ID,MY,BN,PK,BD,SA,AE,QA,KW,BH,OM,JO,EG,MA,DZ,TN,TR,IQ,AF,UZ,KZ,AZ,SN,ML,NE"
+        },
+        {
+            "id": "songkran",
+            "inicio": 20270410,
+            "fim": 20270417,
+            "bonus": 2.0,
+            "paises": "TH"
+        }
+    ]
 }
